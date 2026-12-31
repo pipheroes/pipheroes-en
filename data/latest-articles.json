@@ -1,0 +1,14 @@
+{
+  "language": "en",
+  "articles": [
+    {
+      "title": "Hello World",
+      "excerpt": "The first Pipheroes article publishing test in English.",
+      "language": "en",
+      "languageName": "English",
+      "publishedAt": "2025-04-15",
+      "slug": "hello-world",
+      "url": "/2025/04/hello-world.html"
+    }
+  ]
+}
