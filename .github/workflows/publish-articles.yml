@@ -17,12 +17,12 @@ concurrency:
   group: publish-pages-en
   cancel-in-progress: true
 
-permissions:
-  contents: read
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Check out English website source
         uses: actions/checkout@v4
